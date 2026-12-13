@@ -36,7 +36,7 @@ jobs:
         toolchain: ${{ matrix.rust }}
     - name: Build & test ${{ matrix.profile }}
       run: |
-        sudo apt-get install ---yes --no-install-recommends libgpgme-dev
+        sudo apt-get install --yes --no-install-recommends libgpgme-dev
         cargo build --profile=${{ matrix.profile }} --all-targets
         cargo test --profile=${{ matrix.profile }}
   clippy:
