@@ -49,4 +49,4 @@ jobs:
           components: clippy
       - run: |
           sudo apt-get install --yes --no-install-recommends libgpgme-dev
-          cargo clippy --no-deps --all-targets --all-features --tests -- -A unknown_lints -A deprecated -D warnings
+          cargo clippy --no-deps --all-targets --all-features -- -A unknown_lints -A deprecated -D warnings
