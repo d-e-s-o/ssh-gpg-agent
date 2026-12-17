@@ -58,7 +58,7 @@ version = "0.6"
 features = ["agent"]
 
 [dependencies.ssh-key]
-version = "0.6.7"
+version = "0.7.0"
 default-features = false
 features = ["std"]
 
